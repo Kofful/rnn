@@ -1,0 +1,1 @@
+{"dataset": "ud-uk-iu", "task": "T4", "tags": ["ADJ", "ADP", "ADV", "AUX", "CCONJ", "DET", "INTJ", "NOUN", "NUM", "PART", "PRON", "PROPN", "PUNCT", "SCONJ", "SYM", "VERB", "X"], "scheme": "pos", "sizes": {"public": 6194, "hidden": 860}}
