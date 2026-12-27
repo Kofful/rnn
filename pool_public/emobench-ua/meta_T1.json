@@ -1,0 +1,1 @@
+{"dataset": "emobench-ua", "task": "T1", "labels": ["Anger", "Disgust", "Fear", "Joy", "None", "Sadness", "Surprise"], "sizes": {"public": 2650, "hidden": 2199}}
